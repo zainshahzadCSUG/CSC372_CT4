@@ -1,0 +1,39 @@
+START
+
+CREATE abstract class Shape
+    Shape -> surface_area()
+    Shape -> volume()
+
+CREATE class Sphere extends Shape
+    Sphere -> radius
+    Sphere -> constructor(radius)
+    Sphere -> surface_area()
+    Sphere -> volume()
+    Sphere -> toString()
+
+CREATE class Cylinder extends Shape
+    Cylinder -> radius
+    Cylinder -> height
+    Cylinder -> constructor(radius, height)
+    Cylinder -> surface_area()
+    Cylinder -> volume()
+    Cylinder -> toString()
+
+CREATE class Cone extends Shape
+    Cone -> radius
+    Cone -> height
+    Cone -> constructor(radius, height)
+    Cone -> surface_area()
+    Cone -> volume()
+    Cone -> toString()
+
+CREATE driver class ShapeArray
+    main()
+        -> create Sphere
+        -> create Cylinder
+        -> create Cone
+        -> store objects in shapeArray
+        -> loop through shapeArray
+            -> print object data
+
+END
